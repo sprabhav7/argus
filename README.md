@@ -106,4 +106,4 @@ argus/
 
 ## License
 
-MIT
+MITNC
